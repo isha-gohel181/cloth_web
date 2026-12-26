@@ -55,7 +55,7 @@ export default function ResponsibilitySection() {
           <div className="csr-visual-backing" aria-hidden="true" />
           <div className="csr-strip-visual">
             <img
-              src="/images/fabrics/resource-care.png"
+              src="/images/fabrics/resource-care.webp"
               alt="Illustrative textile facility with greenery and water treatment channel"
               loading="lazy"
             />

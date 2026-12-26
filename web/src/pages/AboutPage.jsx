@@ -71,8 +71,10 @@ export default function AboutPage() {
         <div className="about-hero-bg" aria-hidden="true">
           <img
             ref={bgImgRef}
-            src="/images/factory/factory-weaving-floor.jpg"
+            src="/images/factory/factory-weaving-floor.webp"
             alt="Original Ashima Fabrics weaving floor with rows of textile looms"
+            decoding="async"
+            fetchPriority="high"
           />
         </div>
         <div className="about-hero-scrim" aria-hidden="true" />
@@ -121,8 +123,10 @@ export default function AboutPage() {
             <div className="about-hero-backing" aria-hidden="true" />
             <div className="about-hero-card">
               <img
-                src="/images/fabrics/fabric-textures.png"
+                src="/images/fabrics/fabric-textures.webp"
                 alt="Illustrative woven fabrics and yarn in warm natural colors"
+                loading="lazy"
+                decoding="async"
               />
               <span className="about-hero-stamp tabular">EST. 1989 · SURAT</span>
               <div className="about-hero-caption">
@@ -288,7 +292,7 @@ export default function AboutPage() {
           <div className="about-rd-backing" aria-hidden="true" />
           <div className="page-hero-visual">
             <img
-              src="/images/fabrics/fabric-inspection.png"
+              src="/images/fabrics/fabric-inspection.webp"
               alt="Illustrative textile quality inspection"
               loading="lazy"
             />
@@ -320,7 +324,7 @@ export default function AboutPage() {
             <ScrollReveal className="about-founder-card">
               <figure className="about-founder-portrait">
                 <img
-                  src="/images/company/founder-sanjay-mangukiya.jpg"
+                  src="/images/company/founder-sanjay-mangukiya.webp"
                   alt="Sanjay Mangukiya, Founder of Ashima Fabrics"
                   loading="lazy"
                 />
@@ -339,7 +343,7 @@ export default function AboutPage() {
             <ScrollReveal delay={90} className="about-founder-card">
               <figure className="about-founder-portrait">
                 <img
-                  src="/images/company/founder-manav.jpg"
+                  src="/images/company/founder-manav.webp"
                   alt="Manav Mangukiya, Next-Generation Leadership at Ashima Fabrics and amofii"
                   loading="lazy"
                 />

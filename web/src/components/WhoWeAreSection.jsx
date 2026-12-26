@@ -108,7 +108,7 @@ export default function WhoWeAreSection() {
           <Link to="/about" className="who-dossier-card">
             <div className="who-dossier-media">
               <img
-                src="/images/fabrics/fabric-textures.png"
+                src="/images/fabrics/fabric-textures.webp"
                 alt="Close-up of woven textile textures crafted by Ashima Fabrics"
                 loading="lazy"
               />

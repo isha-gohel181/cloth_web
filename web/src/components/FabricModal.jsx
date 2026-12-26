@@ -45,7 +45,7 @@ export default function FabricModal({ fabric, onClose }) {
         </button>
 
         <div className="modal-visual">
-          <img src={fabric.image} alt={fabric.name} />
+          <img src={fabric.image} alt={fabric.name} decoding="async" />
         </div>
 
         <div className="modal-body">

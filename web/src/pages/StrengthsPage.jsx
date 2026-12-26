@@ -9,7 +9,7 @@ const STRENGTHS = [
     title: 'Modern weaving & sampling infrastructure',
     description:
       'Our manufacturing operations combine water-jet and rapier weaving capabilities with dedicated fabric sampling and modern equipment for responsive product development.',
-    image: '/images/fabrics/strength-technology.png',
+    image: '/images/fabrics/strength-technology.webp',
     imageAlt: 'A loom weaving pale cloth',
   },
   {
@@ -18,7 +18,7 @@ const STRENGTHS = [
     title: 'Testing discipline & specification control',
     description:
       'Our R&D approach places testing methods and customer quality specifications at the centre of every batch—ensuring consistency from greige to finished fabric.',
-    image: '/images/fabrics/strength-quality.png',
+    image: '/images/fabrics/strength-quality.webp',
     imageAlt: 'Fabric being examined in a textile quality lab',
   },
   {
@@ -27,7 +27,7 @@ const STRENGTHS = [
     title: 'Collaborative development & customer support',
     description:
       'We aim to understand the intended application deeply and work collaboratively with apparel brands, converters and furnishing houses towards practical fabric directions.',
-    image: '/images/fabrics/strength-partnership.png',
+    image: '/images/fabrics/strength-partnership.webp',
     imageAlt: 'Fabric swatches reviewed collaboratively at a worktable',
   },
 ];
@@ -41,7 +41,7 @@ export default function StrengthsPage() {
         title="Capability in"
         italicTitle="every detail."
         description="A considered approach to manufacturing, quality and customer relationships—built around the fundamentals that matter."
-        image="/images/fabrics/illustrative-loom.png"
+        image="/images/fabrics/illustrative-loom.webp"
         imageAlt="Illustrative loom weaving a wide roll of ivory fabric"
         caption="Strong foundations · Steady progress"
         stamp="SURAT INFRASTRUCTURE"

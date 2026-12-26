@@ -58,8 +58,10 @@ export default function PageHero({
       <div className="sub-hero-bg" aria-hidden="true">
         <img
           ref={bgImgRef}
-          src="/images/factory/factory-weaving-floor.jpg"
+          src="/images/factory/factory-weaving-floor.webp"
           alt=""
+          decoding="async"
+          fetchPriority="high"
         />
       </div>
       <div className="sub-hero-scrim" aria-hidden="true" />
@@ -115,7 +117,7 @@ export default function PageHero({
         <div className="sub-hero-visual subhero-stagger">
           <div className="sub-hero-backing" aria-hidden="true" />
           <figure className="sub-hero-card">
-            <img src={image} alt={imageAlt} />
+            <img src={image} alt={imageAlt} decoding="async" fetchPriority="high" />
             {stamp && <span className="sub-hero-stamp tabular">{stamp}</span>}
             {caption && (
               <figcaption className="sub-hero-caption">

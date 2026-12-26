@@ -11,7 +11,7 @@ const APPROACH_PILLARS = [
     title: 'Technology & manufacturing',
     description:
       'Infrastructure and process knowledge across water-jet and rapier weaving systems with dedicated fabric sampling.',
-    image: '/images/fabrics/strength-technology.png',
+    image: '/images/fabrics/strength-technology.webp',
     imageAlt: 'A loom weaving pale cloth',
   },
   {
@@ -19,7 +19,7 @@ const APPROACH_PILLARS = [
     title: 'Quality commitment',
     description:
       'Product quality is central to our approach, with attention to testing methods and customer specifications.',
-    image: '/images/fabrics/strength-quality.png',
+    image: '/images/fabrics/strength-quality.webp',
     imageAlt: 'Fabric being examined in a textile quality lab',
   },
   {
@@ -27,7 +27,7 @@ const APPROACH_PILLARS = [
     title: 'Customer support',
     description:
       'A collaborative approach helps us understand requirements and work towards practical fabric solutions.',
-    image: '/images/fabrics/strength-partnership.png',
+    image: '/images/fabrics/strength-partnership.webp',
     imageAlt: 'Fabric swatches reviewed collaboratively at a worktable',
   },
 ];
@@ -99,6 +99,8 @@ export default function ApproachSection() {
                   src={item.image}
                   alt={item.imageAlt}
                   className={activeApproach === idx ? 'is-visible' : ''}
+                  loading="lazy"
+                  decoding="async"
                 />
               ))}
               <div className="photo-caption tabular">
@@ -117,7 +119,7 @@ export default function ApproachSection() {
               onClick={() => setActiveApproach(idx)}
             >
               <div className="strength-mobile-img">
-                <img src={item.image} alt={item.imageAlt} loading="lazy" />
+                <img src={item.image} alt={item.imageAlt} loading="lazy" decoding="async" />
               </div>
               <div className="strength-row-content">
                 <span className="strength-row-no tabular">{item.number}</span>

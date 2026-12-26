@@ -42,7 +42,7 @@ export default function OurVentureSection() {
           <div className="venture-image">
             <img
               ref={imgRef}
-              src="/images/fabrics/illustrative-loom.png"
+              src="/images/fabrics/illustrative-loom.webp"
               alt="Illustrative loom weaving a wide roll of ivory fabric"
               loading="lazy"
             />

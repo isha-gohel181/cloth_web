@@ -53,7 +53,7 @@ export default function Header() {
           aria-label="Ashima Fabrics home"
           onClick={() => setMenuOpen(false)}
         >
-          <img src="/images/company/ashima-logo.png" alt="Ashima Fabrics emblem" />
+          <img src="/images/company/ashima-logo.png" alt="Ashima Fabrics emblem" decoding="async" />
           <div className="brand-copy">
             <strong>Ashima Fabrics</strong>
             <small>Change · Convert · Create</small>

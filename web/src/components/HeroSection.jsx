@@ -8,7 +8,7 @@ import './HeroSection.css';
 const FLOATING_SWATCHES = [
   {
     slot: 'swatch-5',
-    src: '/images/fabrics/illustrative-loom.png',
+    src: '/images/fabrics/illustrative-loom.webp',
     alt: 'Illustrative loom weaving a wide roll of ivory fabric',
     label: 'Weaving Craft',
     meta: 'Water-jet & Rapier',
@@ -20,7 +20,7 @@ const FLOATING_SWATCHES = [
   },
   {
     slot: 'swatch-2',
-    src: '/images/products/occasion-fabrics.png',
+    src: '/images/products/occasion-fabrics.webp',
     alt: 'Decorative fabric for occasion wear',
     label: 'Dress Material',
     meta: '70 – 165 GSM',
@@ -32,7 +32,7 @@ const FLOATING_SWATCHES = [
   },
   {
     slot: 'swatch-1',
-    src: '/images/products/home-furnishings.png',
+    src: '/images/products/home-furnishings.webp',
     alt: 'Home furnishing fabric in a warm interior',
     label: 'Home Furnishing',
     meta: '180 – 380 GSM',
@@ -44,7 +44,7 @@ const FLOATING_SWATCHES = [
   },
   {
     slot: 'swatch-3',
-    src: '/images/products/shirting-fabrics.png',
+    src: '/images/products/shirting-fabrics.webp',
     alt: 'Pale blue and white shirting fabric',
     label: 'Shirting',
     meta: '105 – 155 GSM',
@@ -56,7 +56,7 @@ const FLOATING_SWATCHES = [
   },
   {
     slot: 'swatch-4',
-    src: '/images/fabrics/fabric-textures.png',
+    src: '/images/fabrics/fabric-textures.webp',
     alt: 'Woven fabric texture',
     label: 'Custom Fabrics',
     meta: '65 – 300 GSM',
@@ -153,8 +153,10 @@ export default function HeroSection() {
       <div className="cinematic-hero-bg" aria-hidden="true">
         <img
           ref={bgImgRef}
-          src="/images/factory/factory-weaving-floor.jpg"
+          src="/images/factory/factory-weaving-floor.webp"
           alt="Original Ashima Fabrics weaving floor with rows of textile looms"
+          decoding="async"
+          fetchPriority="high"
         />
       </div>
       <div className="cinematic-hero-scrim" aria-hidden="true" />
@@ -185,8 +187,10 @@ export default function HeroSection() {
 
           <Link to="/about" className="hero-founder-badge hero-copy-stagger">
             <img
-              src="/images/company/founder-sanjay-mangukiya.jpg"
+              src="/images/company/founder-sanjay-mangukiya.webp"
               alt="Sanjay Mangukiya, Founder of Ashima Fabrics"
+              decoding="async"
+              fetchPriority="high"
             />
             <div>
               <strong>Sanjay Mangukiya</strong>
@@ -228,7 +232,7 @@ export default function HeroSection() {
 
           {FLOATING_SWATCHES.map((item) => (
             <Link key={item.slot} to={item.to} className={`swatch-float ${item.slot}`}>
-              <img src={item.src} alt={item.alt} />
+              <img src={item.src} alt={item.alt} loading="lazy" decoding="async" />
               <span className="swatch-label">
                 <span>{item.label}</span>
                 <small className="swatch-meta tabular">{item.meta}</small>

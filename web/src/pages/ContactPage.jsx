@@ -85,7 +85,7 @@ export default function ContactPage() {
         indexLabel="06 / 06"
         title="Let’s create something together."
         description="Tell us about your fabric requirement, application or enquiry. We look forward to hearing from you."
-        image="/images/fabrics/contact-swatches.png"
+        image="/images/fabrics/contact-swatches.webp"
         imageAlt="Illustrative display of fabric sample books and folded textiles"
         caption="We’re here to start a conversation"
       />

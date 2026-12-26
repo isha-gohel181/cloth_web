@@ -48,7 +48,7 @@ export default function OpeningSwatchFolio() {
             <div className="folio-inside">
               <div className="folio-inside-img">
                 <img
-                  src="/images/factory/factory-weaving-floor.jpg"
+                  src="/images/factory/factory-weaving-floor.webp"
                   alt="Original Ashima Fabrics weaving floor with rows of textile looms"
                   loading="lazy"
                 />

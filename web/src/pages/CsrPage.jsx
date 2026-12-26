@@ -43,7 +43,7 @@ export default function CsrPage() {
         title="Progress with"
         italicTitle="responsibility."
         description="We believe responsible manufacturing begins with awareness, care for resources and respect for the environment around us."
-        image="/images/fabrics/resource-care.png"
+        image="/images/fabrics/resource-care.webp"
         imageAlt="Illustrative textile facility with greenery and water treatment channel"
         caption="Care in the way we move forward"
         stamp="SUSTAINABLE OPERATIONS"

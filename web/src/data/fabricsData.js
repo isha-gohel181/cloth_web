@@ -11,8 +11,8 @@ export const STATIC_CATEGORIES = [
     compositions: ['Polyester', 'Cationic Blend', 'Polyester-Cotton'],
     denierRange: '150D – 600D',
     gsmRange: '180 – 380 GSM',
-    image: '/images/products/home-furnishings.png',
-    businessImage: '/images/products/business-home-furnishing.png',
+    image: '/images/products/home-furnishings.webp',
+    businessImage: '/images/products/business-home-furnishing.webp',
     imageAlt: 'Home furnishing fabric in a warm interior',
   },
   {
@@ -27,8 +27,8 @@ export const STATIC_CATEGORIES = [
     compositions: ['Polyester', 'Nylon Blend', 'Cationic Blend'],
     denierRange: '30D – 150D',
     gsmRange: '70 – 165 GSM',
-    image: '/images/products/occasion-fabrics.png',
-    businessImage: '/images/products/business-occasion.png',
+    image: '/images/products/occasion-fabrics.webp',
+    businessImage: '/images/products/business-occasion.webp',
     imageAlt: 'Decorative fabric for occasion wear',
   },
   {
@@ -43,8 +43,8 @@ export const STATIC_CATEGORIES = [
     compositions: ['Polyester-Viscose', 'Polyester-Cotton', 'Micro Polyester'],
     denierRange: '50D – 120D',
     gsmRange: '105 – 155 GSM',
-    image: '/images/products/shirting-fabrics.png',
-    businessImage: '/images/products/business-shirting.png',
+    image: '/images/products/shirting-fabrics.webp',
+    businessImage: '/images/products/business-shirting.webp',
     imageAlt: 'Pale blue and white shirting fabric',
   },
   {
@@ -59,8 +59,8 @@ export const STATIC_CATEGORIES = [
     compositions: ['Polyester', 'Cationic Blend', 'Nylon Blend'],
     denierRange: '40D – 300D',
     gsmRange: '65 – 300 GSM',
-    image: '/images/products/textile-range.png',
-    businessImage: '/images/products/business-fabrics.png',
+    image: '/images/products/textile-range.webp',
+    businessImage: '/images/products/business-fabrics.webp',
     imageAlt: 'A range of woven textile samples',
   },
 ];
@@ -81,7 +81,7 @@ export const STATIC_FABRICS = [
     useCase: 'Curtains, sheer-lined drapery & residential interiors',
     description:
       'Two-tone cationic slub texture offering natural linen aesthetics with high dimensional stability and sunlight resistance.',
-    image: '/images/products/home-furnishings.png',
+    image: '/images/products/home-furnishings.webp',
     isFeatured: true,
   },
   {
@@ -99,7 +99,7 @@ export const STATIC_FABRICS = [
     useCase: 'Sofa upholstery, accent chairs & hospitality seating',
     description:
       'Dense, tactile upholstery textile engineered for durability and warm architectural tones.',
-    image: '/images/products/business-home-furnishing.png',
+    image: '/images/products/business-home-furnishing.webp',
     isFeatured: false,
   },
   {
@@ -117,7 +117,7 @@ export const STATIC_FABRICS = [
     useCase: 'Occasion wear, ethnic ensembles & layered silhouettes',
     description:
       'Translucent, luminous weave with delicate sheen and clean structure for structured festive garments.',
-    image: '/images/products/occasion-fabrics.png',
+    image: '/images/products/occasion-fabrics.webp',
     isFeatured: true,
   },
   {
@@ -135,7 +135,7 @@ export const STATIC_FABRICS = [
     useCase: 'Kurtis, festive dress material & boutique separates',
     description:
       'Rich cross-dyed depth with fluid drape and subtle micro-geometric dobby motifs.',
-    image: '/images/products/business-occasion.png',
+    image: '/images/products/business-occasion.webp',
     isFeatured: false,
   },
   {
@@ -153,7 +153,7 @@ export const STATIC_FABRICS = [
     useCase: 'Formal shirts, corporate uniforms & smart casuals',
     description:
       'Balanced air permeability and crisp collar-hold performance tailored for all-day comfort.',
-    image: '/images/products/shirting-fabrics.png',
+    image: '/images/products/shirting-fabrics.webp',
     isFeatured: true,
   },
   {
@@ -171,7 +171,7 @@ export const STATIC_FABRICS = [
     useCase: 'Everyday shirting, overshirts & travel wear',
     description:
       'Subtle heather basket weave combining structured handfeel with low-maintenance recovery.',
-    image: '/images/products/business-shirting.png',
+    image: '/images/products/business-shirting.webp',
     isFeatured: false,
   },
   {
@@ -189,7 +189,7 @@ export const STATIC_FABRICS = [
     useCase: 'Printing base, garment lining & custom dyeing',
     description:
       'Uniform reed-to-pick consistency for digital printing, piece dyeing and commercial converting.',
-    image: '/images/products/textile-range.png',
+    image: '/images/products/textile-range.webp',
     isFeatured: true,
   },
   {
@@ -207,7 +207,7 @@ export const STATIC_FABRICS = [
     useCase: 'Outerwear shells, utility apparel & structured panels',
     description:
       'High-tenacity blend engineered for tear resistance and clean matte surface uniformity.',
-    image: '/images/products/business-fabrics.png',
+    image: '/images/products/business-fabrics.webp',
     isFeatured: false,
   },
 ];

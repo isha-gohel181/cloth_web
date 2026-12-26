@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="footer-brand-col">
           <div className="footer-brand-head">
             <div className="footer-logo-badge">
-              <img src="/images/company/ashima-logo.png" alt="Ashima Fabrics emblem" />
+              <img src="/images/company/ashima-logo.png" alt="Ashima Fabrics emblem" loading="lazy" decoding="async" />
             </div>
             <div>
               <strong>Ashima Fabrics</strong>

@@ -124,7 +124,7 @@ export default function BusinessPage() {
         title="Fabrics shaped around"
         italicTitle="how you create."
         description="A fabric-focused business spanning home furnishing, fancy dress material, shirting and custom greige or finished textile requirements."
-        image="/images/products/textile-range.png"
+        image="/images/products/textile-range.webp"
         imageAlt="A range of woven textile samples"
         caption="A world of fabric possibilities"
         stamp="4 CORE LINES · SURAT"
